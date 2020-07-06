@@ -1,0 +1,2 @@
+# Welcome to the WikiGo-Bootstrap wiki!
+WikiGo (Bootstrap version) is a free open-source go wiki application. You are free to modify it and adapt it to your likes, but please keep the attribution at the footer.
